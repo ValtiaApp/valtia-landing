@@ -1,0 +1,54 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = 'Agendar una demo | Valtia';
+const description =
+  '30 minutos por videollamada. Te mostramos ValtiaApp con un estudio de ejemplo y vemos qué plan te ' +
+  'sirve.';
+---
+<Layout title={title} description={description}>
+<div data-ruta="demo">
+  <section class="form-cabeza">
+    <div class="riel">
+      <div class="marca-linea"><img src="/img/ac2ee82589.png" alt="">ValtiaApp</div>
+      <h1>Agendar una demo</h1>
+      <p class="bajada" style="margin-top:12px">30 minutos por videollamada. Te mostramos ValtiaApp con un estudio de ejemplo y vemos qué plan te sirve.</p>
+    </div>
+  </section>
+  <div class="riel form-grid">
+    <form class="form" id="f-demo" novalidate>
+      <div class="paso activo" data-paso="1">
+        <div class="dos">
+          <div class="campo" id="d-nom"><label for="d-nombre">Nombre</label><input type="text" id="d-nombre" autocomplete="name"><p class="error">Escribe tu nombre.</p></div>
+          <div class="campo" id="d-emp"><label for="d-empresa">Agencia o consultora</label><input type="text" id="d-empresa" autocomplete="organization"><p class="error">Escribe el nombre de tu empresa.</p></div>
+          <div class="campo" id="d-mail"><label for="d-correo">Correo</label><input type="email" id="d-correo" autocomplete="email"><p class="error">Escribe un correo válido, como nombre@agencia.cl.</p></div>
+          <div class="campo"><label for="d-tel">Teléfono (opcional)</label><input type="tel" id="d-tel" autocomplete="tel"></div>
+        </div>
+        <fieldset>
+          <legend>¿Cuántos estudios cualitativos hacen al mes?</legend>
+          <div class="chips">
+            <div class="chip"><input type="radio" name="vol" id="v1" value="1"><label for="v1">1</label></div>
+            <div class="chip"><input type="radio" name="vol" id="v2" value="2 a 4"><label for="v2">2 a 4</label></div>
+            <div class="chip"><input type="radio" name="vol" id="v3" value="5 a 10"><label for="v3">5 a 10</label></div>
+            <div class="chip"><input type="radio" name="vol" id="v4" value="Más de 10"><label for="v4">Más de 10</label></div>
+          </div>
+          <p class="ayuda" id="sugerencia" style="margin-top:10px;font-size:14px;color:var(--purpura);font-weight:600" aria-live="polite"></p>
+        </fieldset>
+        <div id="d-ok"><label class="consent"><input type="checkbox" id="d-consent"><span>Acepto que Valtia use estos datos para contactarme.</span></label><p class="error">Necesitamos tu autorización para contactarte.</p></div>
+      </div>
+      <div class="paso" data-paso="2">
+        <div class="listo">
+          <div class="ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></svg></div>
+          <h2>Listo, te contactamos para fijar la hora</h2>
+          <p class="bajada" id="listo-d">Te escribimos dentro de 1 día hábil.</p>
+        </div>
+      </div>
+      <div class="navf"><button type="button" class="btn btn-p" id="d-enviar" style="margin-left:auto">Pedir demo</button></div>
+    </form>
+    <aside class="lado">
+      <div class="caja"><h3>En la demo vemos</h3><ol><li>Cómo subir un estudio</li><li>Un análisis y un informe reales de ejemplo</li><li>Qué plan te conviene según tus horas</li></ol></div>
+      <div class="caja"><h3>¿Necesitas que hagamos el estudio por ti?</h3><p style="font-size:14.5px" class="texto-gris">Lo cotizamos como estudio, no como plan.</p><a class="enlace" href="/cotizar" style="display:inline-block;margin-top:8px">Cotizar un estudio</a></div>
+    </aside>
+  </div>
+</div>
+</Layout>

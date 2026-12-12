@@ -1,0 +1,111 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = 'Habla con Valtito | Valtia';
+const description =
+  'Valtito es el asistente de Valtia en WhatsApp. Todo lo que necesites puedes pedírselo: una ' +
+  'cotización, precios, ayuda con el software o cualquier duda. Y si…';
+---
+<Layout title={title} description={description}>
+<div data-ruta="cotizar">
+  <div class="riel valtito">
+    <div>
+      <h1>Habla con Valtito</h1>
+      <p class="bajada">Valtito es el asistente de Valtia en WhatsApp. Todo lo que necesites puedes pedírselo: una cotización, precios, ayuda con el software o cualquier duda. Y si quieres cotizar un estudio, cuéntale tu problema y te enviamos la cotización en 24 horas.</p>
+      <div class="acciones">
+        <a class="btn btn-p btn-wsp" href="https://wa.me/56985960349?text=Hola%20Valtito%2C%20tengo%20una%20consulta" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>Hablar con Valtito por WhatsApp</a>
+        <span class="numero">+56 9 8596 0349</span>
+      </div>
+    </div>
+    <div class="escena">
+      <a class="personaje" href="https://wa.me/56985960349?text=Hola%20Valtito%2C%20tengo%20una%20consulta" target="_blank" rel="noopener" aria-label="Hablar con Valtito por WhatsApp"><svg viewBox="0 -14 170 186" role="img" aria-label="Ilustración de Valtito">
+            <line x1="80" y1="8" x2="80" y2="-4" stroke="#0D055B" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="80" cy="-7" r="6" fill="#F4CE32"/>
+            <path d="M24 104 L80 158 L136 104 Q150 118 140 134 Q118 166 80 166 Q42 166 20 134 Q10 118 24 104Z" fill="#492BF9"/>
+            <g transform="rotate(-28 144 112)"><rect x="138" y="80" width="13" height="36" rx="6.5" fill="#492BF9"/><circle cx="144.5" cy="78" r="8" fill="#492BF9"/></g>
+            <rect x="45" y="23" width="70" height="70" rx="17" transform="rotate(45 80 58)" fill="#492BF9"/>
+            <rect x="56" y="42" width="48" height="32" rx="13" fill="#FFFFFF"/>
+            <ellipse cx="70" cy="56" rx="4.2" ry="5.4" fill="#0D055B"/>
+            <ellipse cx="90" cy="56" rx="4.2" ry="5.4" fill="#0D055B"/>
+            <circle cx="71.4" cy="54" r="1.4" fill="#FFFFFF"/><circle cx="91.4" cy="54" r="1.4" fill="#FFFFFF"/>
+            <path d="M73 65 Q80 70.5 87 65" fill="none" stroke="#0D055B" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="63" cy="65" r="3" fill="#F52EA2" opacity=".55"/><circle cx="97" cy="65" r="3" fill="#F52EA2" opacity=".55"/>
+            <path d="M80 112 l9 9 -9 9 -9 -9z" fill="#F4CE32"/>
+          </svg><span class="quien">Valtito<small>Asistente de Valtia en WhatsApp</small><span class="chip-wsp">Escríbele</span></span></a>
+      <ul class="temas-valtito">
+        <li><b>Cotizaciones</b>Cuéntale tu problema y te envía la cotización en 24 horas.</li>
+        <li><b>Precios y planes</b>De los estudios y de ValtiaApp.</li>
+        <li><b>Uso del software</b>Cómo subir un estudio, revisar un análisis o descargar el informe.</li>
+        <li><b>Dudas generales</b>Si no sabe la respuesta, te conecta con el equipo.</li>
+      </ul>
+    </div>
+  </div>
+  <section class="bloque suave">
+    <div class="riel">
+      <div class="otra-via">
+        <h2>¿Quieres cotizar por correo?</h2>
+        <p class="bajada">Si prefieres no usar WhatsApp, responde estas cuatro preguntas y te enviamos la cotización por correo.</p>
+        <div class="form-grid" style="margin-top:32px;padding-bottom:0">
+          <form class="form" id="f-cotizar" novalidate>
+      <div class="progreso" aria-hidden="true"><i class="hecho"></i><i></i><i></i><i></i></div>
+      <div class="paso activo" data-paso="1">
+        <span class="cuenta">1 de 4</span>
+        <h2>¿Qué tipo de estudio buscas?</h2>
+        <fieldset id="b-tipo">
+          <legend style="position:absolute;left:-9999px">Tipo de estudio</legend>
+          <div class="opciones">
+            <div class="opcion"><input type="radio" name="tipo" id="t1" value="Cualitativo"><label for="t1"><b>Cualitativo</b><span>Entrevistas, focus groups</span></label></div>
+            <div class="opcion"><input type="radio" name="tipo" id="t2" value="Cuantitativo"><label for="t2"><b>Cuantitativo</b><span>Encuestas</span></label></div>
+            <div class="opcion"><input type="radio" name="tipo" id="t3" value="Mixto"><label for="t3"><b>Mixto</b><span>Ambos</span></label></div>
+            <div class="opcion"><input type="radio" name="tipo" id="t4" value="No lo sé todavía"><label for="t4"><b>No lo sé todavía</b><span>Te ayudamos a definirlo</span></label></div>
+          </div>
+          <p class="error" style="margin-top:8px">Elige una opción para seguir.</p>
+        </fieldset>
+      </div>
+      <div class="paso" data-paso="2">
+        <span class="cuenta">2 de 4</span>
+        <h2>Sobre el estudio</h2>
+        <div class="campo" id="c-obj"><label for="objetivo">¿Qué necesitas decidir o entender?</label><textarea id="objetivo" placeholder="Por ejemplo: por qué nuestros clientes no renuevan el plan anual."></textarea><p class="error">Escribe al menos una frase.</p></div>
+        <div class="campo"><label for="publico">¿A quién hay que estudiar?</label><input type="text" id="publico" placeholder="Por ejemplo: clientes actuales de 25 a 45 años en Santiago"></div>
+      </div>
+      <div class="paso" data-paso="3">
+        <span class="cuenta">3 de 4</span>
+        <h2>Plazos</h2>
+        <div class="dos">
+          <div class="campo"><label for="plazo">¿Para cuándo lo necesitas?</label><select id="plazo"><option value="">Elige una opción</option><option>Lo antes posible</option><option>En 2 a 4 semanas</option><option>En 1 a 2 meses</option><option>Sin fecha definida</option></select></div>
+          <div class="campo"><label for="licitacion">¿Es una licitación?</label><select id="licitacion"><option>No</option><option>Sí, Mercado Público</option><option>Sí, otro concurso</option></select></div>
+        </div>
+      </div>
+      <div class="paso" data-paso="4">
+        <span class="cuenta">4 de 4</span>
+        <h2>¿A quién le enviamos la propuesta?</h2>
+        <div class="dos">
+          <div class="campo" id="c-nom"><label for="nombre">Nombre</label><input type="text" id="nombre" autocomplete="name"><p class="error">Escribe tu nombre.</p></div>
+          <div class="campo"><label for="empresa">Empresa</label><input type="text" id="empresa" autocomplete="organization"></div>
+          <div class="campo" id="c-mail"><label for="correo">Correo</label><input type="email" id="correo" autocomplete="email"><p class="error">Escribe un correo válido, como nombre@empresa.cl.</p></div>
+          <div class="campo"><label for="tel">Teléfono (opcional)</label><input type="tel" id="tel" autocomplete="tel"></div>
+        </div>
+        <dl class="resumen" id="resumen"></dl>
+        <div id="b-ok"><label class="consent"><input type="checkbox" id="consent"><span>Acepto que Valtia use estos datos para responder mi solicitud.</span></label><p class="error">Necesitamos tu autorización para contactarte.</p></div>
+      </div>
+      <div class="paso" data-paso="5">
+        <div class="listo">
+          <div class="ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></svg></div>
+          <h2>Recibimos tu solicitud</h2>
+          <p class="bajada" id="listo-c">Te enviamos una cotización en 24 horas, o te escribimos antes si necesitamos aclarar algo.</p>
+        </div>
+      </div>
+      <div class="navf"><button type="button" class="btn btn-borde" id="c-atras" hidden>Atrás</button><button type="button" class="btn btn-p" id="c-sig" style="margin-left:auto">Siguiente</button></div>
+    </form>
+          <aside class="lado">
+            <div class="caja" style="background:#fff"><h3>Qué pasa después</h3><ol><li>Leemos tu problema</li><li>Te enviamos la cotización en 24 horas</li><li>Ajustamos juntos el alcance</li></ol></div>
+            <div class="caja" style="background:#fff"><h3>Correo</h3>
+              <div class="contacto"><span>vpina@valtia.cl</span><button type="button" class="copiar" data-copiar="vpina@valtia.cl">Copiar</button></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</Layout>

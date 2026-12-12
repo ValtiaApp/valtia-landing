@@ -1,0 +1,76 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = 'Tu equipo operativo digital | Valtia';
+const description =
+  'Una sola plataforma para transcribir, analizar y armar el informe, sin pagar varias herramientas por ' +
+  'separado. Pronto también para limpiar bases y codificar…';
+---
+<Layout title={title} description={description}>
+<div data-ruta="valtiaapp">
+  <section class="heroe-linea heroe-app">
+    <div class="riel">
+      <div>
+        <h1>Tu equipo operativo digital</h1>
+        <p class="bajada">Una sola plataforma para transcribir, analizar y armar el informe, sin pagar varias herramientas por separado. Pronto también para limpiar bases y codificar respuestas abiertas. Tu equipo se dedica a interpretar y asesorar.</p>
+        <div class="acciones"><a class="btn btn-p" href="https://app.valtia.cl">Probar 14 días gratis</a><a class="btn btn-borde" href="/demo">Agendar demo</a><a class="enlace" href="/precios">Ver planes y precios</a></div>
+        <p class="texto-gris" style="margin-top:14px">¿Tienes dudas sobre el software o los planes? <a class="enlace" href="https://wa.me/56985960349?text=Hola%20Valtito%2C%20tengo%20una%20consulta%20sobre%20ValtiaApp" target="_blank" rel="noopener">Pregúntale a Valtito por WhatsApp</a></p>
+        <p class="letra-chica">Es el mismo software con el que Valtia hace sus propios estudios. Funciona en el navegador, sin instalar nada.</p>
+      </div>
+      <div class="navegador" aria-label="Captura real de ValtiaApp">
+        <div class="barra"><i></i><i></i><i></i><span>app.valtia.cl</span></div>
+        <img src="/img/ff75d4c5ad.png" alt="Pantalla de ValtiaApp con las transcripciones de un estudio completadas y su análisis">
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque suave">
+    <div class="riel">
+      <div class="cabeza"><h2>Así se usa</h2><p class="bajada">Cuatro pasos, igual que en el manual de usuario.</p></div>
+      <ol class="pasos">
+        <li><span class="n">Paso 1</span><h3>Crea el cliente y el proyecto</h3><p>Ordena tus estudios por cliente. Sube la propuesta en PDF, Word o PowerPoint.</p></li>
+        <li><span class="n">Paso 2</span><h3>Sube la pauta y las grabaciones</h3><p>Entrevistas o focus groups en audio o video, o transcripciones que ya tengas.</p></li>
+        <li><span class="n">Paso 3</span><h3>Revisa el análisis</h3><p>Lees el análisis por dimensión, dejas comentarios y lo validas.</p></li>
+        <li><span class="n">Paso 4</span><h3>Descarga los resultados</h3><p>Informe en PDF o Word y presentación en PowerPoint, listos para el cliente.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="bloque">
+    <div class="riel">
+      <div class="cabeza"><h2>Cuatro herramientas, un solo flujo</h2><p class="bajada">Lo que hoy pagas y haces por separado, en un mismo lugar.</p></div>
+      <div class="modulos">
+        <div class="mod"><span class="icono"><svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2z"/></svg></span><h3>Cualitativo</h3><p class="hace">Transcribe con hablantes y analiza por dimensión, con citas revisadas contra la transcripción.</p><p class="reemplaza"><span>Reemplaza</span>Servicios de transcripción y horas ordenando citas.</p></div>
+        <div class="mod"><span class="icono"><svg viewBox="0 0 24 24"><path d="M5 9h3v11H5zm5.5-5h3v16h-3zM16 13h3v7h-3z"/></svg></span><h3>Cuantitativo <span class="etiqueta et-pronto">Próximamente</span></h3><p class="hace">Revisa y limpia la base (duplicados, filtros, saltos) y arma tablas y cruces.</p><p class="reemplaza"><span>Reemplaza</span>Limpieza manual en Excel o SPSS.</p></div>
+        <div class="mod"><span class="icono"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z"/></svg></span><h3>Codificación <span class="etiqueta et-pronto">Próximamente</span></h3><p class="hace">Propone categorías para las preguntas abiertas y las aplica a cada respuesta.</p><p class="reemplaza"><span>Reemplaza</span>Codificar a mano respuesta por respuesta.</p></div>
+        <div class="mod"><span class="icono"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm-1 7V3.5L18.5 9zM8 13h8v2H8zm0 4h8v2H8z"/></svg></span><h3>Reportería</h3><p class="hace">Arma el informe y la presentación con tu marca o la plantilla de tu cliente.</p><p class="reemplaza"><span>Reemplaza</span>Armar el informe y las láminas desde cero.</p></div>
+      </div>
+      <div class="probada">
+        <div><h3>Probada en estudios reales</h3><p>Es la misma herramienta que Valtia usa con sus clientes. Cada análisis pasa por doble validación: la app revisa sus propios resultados y un profesional los aprueba antes de entregarlos.</p></div>
+        <div><h3>Trabajo en equipo</h3><p>Invita a tu equipo con roles. Todos ven los mismos clientes y proyectos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque oscuro">
+    <div class="riel">
+      <div class="cabeza"><h2>Tus datos y los de tus clientes, protegidos</h2><p style="font-size:17px;max-width:60ch">Los archivos se guardan en Amazon S3. Cada organización ve solo sus estudios, y se entra por invitación.</p></div>
+      <div class="formatos">
+        <div><h3>Grabaciones</h3><p>MP4, MOV, AVI, MP3, WAV y M4A</p></div>
+        <div><h3>Pautas y transcripciones</h3><p>PDF, Word y TXT</p></div>
+        <div><h3>Encuestas</h3><p>Cuestionario en PDF y base en Excel o CSV</p></div>
+      </div>
+      <p class="enlaces-app" style="margin-top:22px;font-size:14px"><a href="#">Política de privacidad y seguridad de ValtiaApp</a> · <a href="#">Términos y condiciones de ValtiaApp</a></p>
+    </div>
+  </section>
+
+  <section class="cierre">
+    <div class="riel">
+      <div class="caja">
+        <div><h2>Mira cómo funcionaría con uno de tus estudios</h2><p>En 30 minutos te mostramos ValtiaApp con un estudio de ejemplo y vemos qué plan te conviene.</p></div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-blanco" href="/demo">Agendar demo</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+</Layout>

@@ -1,0 +1,108 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = 'Planes de ValtiaApp | Valtia';
+const description =
+  'Elige según cuántos estudios hace tu equipo al mes, cualitativos y cuantitativos. Valores netos en ' +
+  'pesos chilenos, más IVA.';
+---
+<Layout title={title} description={description}>
+<div data-ruta="precios">
+  <section class="precios-cabeza">
+    <div class="riel">
+      <div class="marca-linea"><img src="/img/ac2ee82589.png" alt="">ValtiaApp<span class="para">Para empresas de investigación de mercados</span></div>
+      <h1>Planes de ValtiaApp</h1>
+      <p class="bajada" style="margin-top:14px">Elige según cuántos estudios hace tu equipo al mes, cualitativos y cuantitativos. Valores netos en pesos chilenos, más IVA.</p>
+    </div>
+  </section>
+  <section style="padding-bottom:96px">
+    <div class="riel">
+      <div>
+        <div class="periodo">
+          <span>Mensual</span>
+          <button type="button" class="interruptor" id="anual" role="switch" aria-checked="false" aria-label="Pago anual"></button>
+          <span>Anual</span><span class="ahorro">2 meses gratis</span>
+        </div>
+        <div class="planes">
+          <div class="plan">
+            <span class="nombre">Inicial</span>
+            <p class="para">Investigadores independientes y consultoras que parten</p>
+            <div class="monto" data-mensual="90000">$90.000 <small>/mes</small></div>
+            <p class="detalle-monto"></p>
+            <div class="horas"><b>1 estudio cuali + 1 cuanti al mes</b>10 horas de audio y 1 base de encuesta</div>
+            <ul><li>1 usuario</li><li>Informes con tu marca</li><li>Soporte por correo</li></ul>
+            <a class="btn btn-borde" href="/demo">Agendar demo</a>
+          </div>
+          <div class="plan">
+            <span class="nombre">Equipo</span>
+            <p class="para">Consultoras pequeñas con flujo estable</p>
+            <div class="monto" data-mensual="170000">$170.000 <small>/mes</small></div>
+            <p class="detalle-monto"></p>
+            <div class="horas"><b>2 estudios cuali + 1 cuanti al mes</b>20 horas de audio y 1 base de encuesta</div>
+            <ul><li>3 usuarios</li><li>Hasta 3 plantillas de tus clientes</li><li>Soporte por correo y WhatsApp</li></ul>
+            <a class="btn btn-borde" href="/demo">Agendar demo</a>
+          </div>
+          <div class="plan dest">
+            <span class="nombre">Profesional</span>
+            <p class="para">Agencias boutique y equipos de insights</p>
+            <div class="monto" data-mensual="310000">$310.000 <small>/mes</small></div>
+            <p class="detalle-monto"></p>
+            <div class="horas"><b>4 estudios cuali + 2 cuanti al mes</b>40 horas de audio y 2 bases de encuesta</div>
+            <ul><li>6 usuarios</li><li>Hasta 10 plantillas de tus clientes</li><li>Soporte prioritario</li><li>Capacitación inicial del equipo</li></ul>
+            <a class="btn btn-p" href="/demo">Agendar demo</a>
+          </div>
+          <div class="plan">
+            <span class="nombre">Agencia</span>
+            <p class="para">Agencias medianas y grandes</p>
+            <div class="monto" data-mensual="560000">$560.000 <small>/mes</small></div>
+            <p class="detalle-monto"></p>
+            <div class="horas"><b>8 estudios cuali + 4 cuanti al mes</b>80 horas de audio y 4 bases de encuesta</div>
+            <ul><li>12 usuarios</li><li>Plantillas de clientes sin límite</li><li>Soporte prioritario con una persona asignada</li><li>Capacitación inicial del equipo</li></ul>
+            <a class="btn btn-borde" href="/demo">Agendar demo</a>
+          </div>
+        </div>
+        <p class="nota-planes">El módulo cuantitativo está en desarrollo: las bases de encuesta de cada plan se habilitan cuando se lance.</p>
+        <div class="enterprise">
+          <div><h3>Enterprise</h3><p style="margin-top:6px">Más de 80 horas o 4 bases al mes, usuarios a medida y contrato anual. Para corporaciones y agencias grandes.</p></div>
+          <a class="btn btn-blanco" href="/demo">Conversemos</a>
+        </div>
+
+        <div class="incluye">
+          <div>
+            <h3>Todos los planes incluyen</h3>
+            <ul class="lista-check" style="margin-top:0">
+              <li><div><b>Transcripción con hablantes identificados</b></div></li>
+              <li><div><b>Análisis por dimensiones</b></div></li>
+              <li><div><b>Citas verificadas contra la transcripción</b></div></li>
+              <li><div><b>Informe y presentación con tu marca</b></div></li>
+              <li><div><b>Controles automáticos de calidad</b></div></li>
+              <li><div><b>Almacenamiento seguro en Amazon S3</b></div></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Condiciones</h3>
+            <div class="condiciones">
+              <div><span>Hora adicional de audio</span><span>$10.000</span></div>
+              <div><span>Pago anual</span><span>2 meses gratis</span></div>
+              <div><span>Revisión de una investigadora de Valtia</span><span>Se cotiza por estudio</span></div>
+            </div>
+            <p class="equivale">Para calcular: una entrevista dura cerca de 1 hora y un focus group 1,5 horas. Un estudio tipo de 6 focus groups son 9 horas.</p>
+          </div>
+        </div>
+      </div>
+
+      
+      <div style="margin-top:80px">
+        <h2 style="font-size:28px;margin-bottom:20px">Preguntas frecuentes</h2>
+        <div class="preguntas">
+          <details><summary>¿Qué pasa si uso menos horas de las de mi plan?</summary><p>Las horas que no uses se acumulan para los meses siguientes, mientras tu plan esté vigente.</p></details>
+          <details><summary>¿Y si me paso de horas?</summary><p>Cada hora adicional cuesta $10.000. Si te pasa todos los meses, subir de plan te sale más barato.</p></details>
+          <details><summary>¿Puedo cambiar de plan?</summary><p>Sí, puedes subir o bajar de plan cuando lo necesites.</p></details>
+          <details><summary>¿Y si prefiero que Valtia haga el estudio completo?</summary><p>Eso no es un plan de ValtiaApp: lo cotizamos como estudio. <a href="/cotizar">Cotizar un estudio</a>.</p></details>
+          <details><summary>¿Los precios incluyen IVA?</summary><p>No. Todos los valores son netos, más IVA.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</Layout>

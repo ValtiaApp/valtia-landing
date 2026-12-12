@@ -1,4 +1,186 @@
 ---
-import landingHtml from '../landing.html?raw';
+import Layout from '../layouts/Layout.astro';
+
+const title = 'Valtia | Te acompañamos en la decisión';
+const description =
+  'Investigamos lo que necesitas saber para que cada decisión se tome con evidencia, desde la pregunta ' +
+  'inicial hasta los resultados.';
 ---
-<Fragment set:html={landingHtml} />
+<Layout title={title} description={description}>
+<div data-ruta="inicio">
+  <section class="banner" id="banner" aria-roledescription="carrusel" aria-label="Valtia">
+    <div class="pista" id="pista">
+      <div class="lamina activa" aria-roledescription="lámina" aria-label="1 de 3">
+        <div class="fondo"><img src="/img/bda15a0a7c.jpg" alt=""></div><div class="velo"></div>
+        <div class="riel">
+          <h1>Te acompañamos en la decisión</h1>
+          <p>Investigamos lo que necesitas saber para que cada decisión se tome con evidencia, desde la pregunta inicial hasta los resultados.</p>
+          <div class="acciones"><a class="btn btn-p" href="/cotizar">Cotizar un estudio</a><a class="btn btn-borde" href="/#como-trabajamos">Cómo trabajamos</a></div>
+        </div>
+      </div>
+      <div class="lamina" aria-roledescription="lámina" aria-label="2 de 3">
+        <div class="fondo"><img src="/img/b66300f362.jpg" alt=""></div><div class="velo"></div>
+        <div class="riel">
+          <h2>Estudios cualitativos y cuantitativos</h2>
+          <p>Entrevistas, focus groups y encuestas, diseñados según lo que necesitas decidir.</p>
+          <div class="acciones"><a class="btn btn-p" href="/#estudios">Ver qué estudios hacemos</a></div>
+        </div>
+      </div>
+      <div class="lamina" aria-roledescription="lámina" aria-label="3 de 3">
+        <div class="fondo"><img src="/img/ff75d4c5ad.png" alt=""></div><div class="velo"></div>
+        <div class="riel">
+          <h2>Estás informado en todo el proceso de investigación</h2>
+          <p>Diseñamos una plataforma para que sigas el avance de tu estudio en cada etapa: campo, análisis y entrega.</p>
+          <div class="acciones"><a class="btn btn-p" href="/cotizar">Cotizar un estudio</a></div>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="chevron izq" id="ban-ant" aria-label="Lámina anterior"><svg viewBox="0 0 22 44"><path d="M19 3 3 22l16 19"/></svg></button>
+    <button type="button" class="chevron der" id="ban-sig" aria-label="Lámina siguiente"><svg viewBox="0 0 22 44"><path d="M3 3l16 19L3 41"/></svg></button>
+  </section>
+  <div class="riel"></div>
+
+  <section class="bloque suave" id="estudios">
+    <div class="riel">
+      <div class="cabeza"><h2>Qué estudios hacemos</h2><p class="bajada">Partimos por lo que necesitas decidir. Después elegimos la metodología que mejor lo responde.</p></div>
+      <h3 class="subtitulo-est">¿Qué necesitas decidir?</h3>
+      <div class="decidir">
+        <div class="decidir-lista" role="tablist" aria-label="Qué necesitas decidir">
+          <button type="button" role="tab" id="t-clientes" aria-controls="p-clientes" aria-selected="true" tabindex="0"><span>¿Quiénes son tus clientes y cómo eligen?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 5.4 10 4l8 8-8 8-1.4-1.4 6.6-6.6z"/></svg></button>
+          <button type="button" role="tab" id="t-marca" aria-controls="p-marca" aria-selected="false" tabindex="-1"><span>¿Cómo te ven y qué tan claro llega tu mensaje?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 5.4 10 4l8 8-8 8-1.4-1.4 6.6-6.6z"/></svg></button>
+          <button type="button" role="tab" id="t-idea" aria-controls="p-idea" aria-selected="false" tabindex="-1"><span>¿Tu idea nueva convence antes de lanzarla?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 5.4 10 4l8 8-8 8-1.4-1.4 6.6-6.6z"/></svg></button>
+          <button type="button" role="tab" id="t-experiencia" aria-controls="p-experiencia" aria-selected="false" tabindex="-1"><span>¿Qué mejorar en la experiencia que ofreces?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 5.4 10 4l8 8-8 8-1.4-1.4 6.6-6.6z"/></svg></button>
+          <button type="button" role="tab" id="t-comunidad" aria-controls="p-comunidad" aria-selected="false" tabindex="-1"><span>¿Qué piensa la comunidad a la que sirves?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 5.4 10 4l8 8-8 8-1.4-1.4 6.6-6.6z"/></svg></button>
+        </div>
+        <div class="decidir-panel">
+          <div class="panel" role="tabpanel" id="p-clientes" aria-labelledby="t-clientes">
+            <div class="foto mascara-c"><img src="/img/cc91ac7497.jpg" alt=""></div>
+            <p class="desc">Qué buscan, qué los hace decidir y en qué se diferencian tus segmentos.</p>
+            <p class="lo-abordamos">Lo solemos abordar con</p>
+            <ul class="tecnicas"><li>Encuesta de segmentación</li><li>Entrevistas en profundidad</li><li>Hábitos y recorrido de compra</li></ul>
+          </div>
+          <div class="panel" role="tabpanel" id="p-marca" aria-labelledby="t-marca" hidden>
+            <div class="foto mascara-c"><img src="/img/b66300f362.jpg" alt=""></div>
+            <p class="desc">Tu imagen frente a la competencia y la recepción de tus campañas y mensajes.</p>
+            <p class="lo-abordamos">Lo solemos abordar con</p>
+            <ul class="tecnicas"><li>Focus groups</li><li>Prueba de piezas y mensajes</li><li>Encuesta de imagen de marca</li></ul>
+          </div>
+          <div class="panel" role="tabpanel" id="p-idea" aria-labelledby="t-idea" hidden>
+            <div class="foto mascara-c"><img src="/img/ec6c09df3b.jpg" alt=""></div>
+            <p class="desc">Pon a prueba un concepto, un producto o un precio antes de invertir.</p>
+            <p class="lo-abordamos">Lo solemos abordar con</p>
+            <ul class="tecnicas"><li>Prueba de concepto</li><li>Prueba de precio</li><li>Grupos de reacción</li></ul>
+          </div>
+          <div class="panel" role="tabpanel" id="p-experiencia" aria-labelledby="t-experiencia" hidden>
+            <div class="foto mascara-c"><img src="/img/a06609575e.jpg" alt=""></div>
+            <p class="desc">Lo que valoran y lo que molesta a tus clientes o a tu propio equipo.</p>
+            <p class="lo-abordamos">Lo solemos abordar con</p>
+            <ul class="tecnicas"><li>Encuesta de satisfacción</li><li>Entrevistas a clientes</li><li>Encuesta a colaboradores</li></ul>
+          </div>
+          <div class="panel" role="tabpanel" id="p-comunidad" aria-labelledby="t-comunidad" hidden>
+            <div class="foto mascara-c"><img src="/img/fd48927307.jpg" alt=""></div>
+            <p class="desc">Vecinos, usuarios o estudiantes: su opinión para instituciones, municipios y colegios.</p>
+            <p class="lo-abordamos">Lo solemos abordar con</p>
+            <ul class="tecnicas"><li>Encuesta a vecinos o usuarios</li><li>Grupos con la comunidad</li><li>Estudios para colegios</li></ul>
+          </div>
+        </div>
+      </div>
+      <h3 class="subtitulo-est">Con qué metodología</h3>
+      <div class="metodos">
+        <article class="metodo">
+          <div class="foto mascara-a"><img src="/img/7d33bbc1dd.jpg" alt=""></div>
+          <h3>Cualitativa</h3>
+          <p>Para entender qué piensan y sienten las personas, en sus propias palabras.</p>
+          <p class="tec">Entrevistas en profundidad, focus groups presenciales u online y etnografía</p>
+          <p class="entrega"><b>Recibes:</b> informe por dimensiones y presentación ejecutiva.</p>
+        </article>
+        <article class="metodo">
+          <div class="foto mascara-a"><img src="/img/1ef621654f.jpg" alt=""></div>
+          <h3>Cuantitativa</h3>
+          <p>Para medir cuántos piensan qué, con datos representativos.</p>
+          <p class="tec">Encuestas online, telefónicas y presenciales, tablas y cruces, y codificación de abiertas</p>
+          <p class="entrega"><b>Recibes:</b> tablas en Excel y presentación con gráficos.</p>
+        </article>
+      </div>
+      <p class="mixta">Combinamos ambas en un estudio mixto: lo cualitativo explora y lo cuantitativo dimensiona, en un solo informe.</p>
+      <div class="tecno">
+        <div><h3>Con tecnología propia</h3><p>Desarrollamos nuestro propio software de análisis. Automatiza lo operativo (transcribir, limpiar la base, codificar y armar el informe) y nuestro equipo se dedica a interpretar. Tú sigues el avance de tu estudio en la plataforma.</p></div>
+        <ul><li>Transcripción y análisis cualitativo</li><li>Limpieza de bases y tablas</li><li>Codificación de abiertas</li><li>Informe con tu marca</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque oscuro" id="como-trabajamos">
+    <div class="riel proceso">
+      <div class="proceso-txt">
+        <h2>Cómo trabajamos</h2>
+        <p class="bajada-clara">Un ciclo, no una línea: después de la entrega seguimos conversando, y cuando aparece la próxima pregunta volvemos a empezar juntos.</p>
+      </div>
+      <div class="rueda">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="39" fill="none" stroke="rgba(255,255,255,.22)" stroke-width=".5"/><path d="M21.02 23.90 A39 39 0 0 1 41.89 11.85" fill="none" stroke="#F4CE32" stroke-width=".7" stroke-dasharray="1.6 1.6"/><path d="M70.45 16.78L69.34 15.10L68.44 16.65Z" fill="rgba(255,255,255,.6)"/><path d="M89.00 51.10L89.90 49.30L88.10 49.30Z" fill="rgba(255,255,255,.6)"/><path d="M68.55 84.32L70.56 84.20L69.66 82.65Z" fill="rgba(255,255,255,.6)"/><path d="M29.55 83.22L30.66 84.90L31.56 83.35Z" fill="rgba(255,255,255,.6)"/><path d="M11.00 48.90L10.10 50.70L11.90 50.70Z" fill="rgba(255,255,255,.6)"/><path d="M31.45 15.68L29.44 15.80L30.34 17.35Z" fill="#F4CE32"/></svg>
+        <ol>
+        <li class="etapa" style="left:50.0%;top:11.0%"><span class="circulo">1</span><h3>Requerimiento</h3><p>Nos cuentas qué necesitas decidir.</p></li>
+        <li class="etapa" style="left:83.8%;top:30.5%"><span class="circulo">2</span><h3>Propuesta</h3><p>Elaboramos una propuesta que responda a tus necesidades.</p></li>
+        <li class="etapa" style="left:83.8%;top:69.5%"><span class="circulo">3</span><h3>Diseño y campo</h3><p>Pauta o cuestionario, entrevistas o encuestas.</p></li>
+        <li class="etapa clave" style="left:50.0%;top:89.0%"><span class="circulo">4</span><h3>Análisis</h3><p>Con software propio y equipo experto.</p></li>
+        <li class="etapa" style="left:16.2%;top:69.5%"><span class="circulo">5</span><h3>Entrega</h3><p>Informe y presentación listos para tu empresa.</p></li>
+        <li class="etapa vuelta" style="left:16.2%;top:30.5%"><span class="circulo">6</span><h3>Seguimos conversando</h3><p>Resolvemos dudas, trabajamos los resultados contigo y proyectamos lo que viene.</p></li>
+        </ol>
+        <p class="centro">Un estudio,<br>una conversación continua</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque">
+    <div class="riel validacion">
+      <div class="foto mascara-c"><img src="/img/ec6c09df3b.jpg" alt="Dos investigadoras revisando resultados en una tableta"></div>
+      <div>
+        <h2 style="font-size:clamp(28px,3.4vw,40px)">Análisis de resultados rápido: las decisiones no pueden esperar</h2>
+        <p class="bajada" style="margin-top:14px">Automatizamos la parte operativa: transcribir, limpiar la base, codificar respuestas y armar el informe. El diseño, el campo y la interpretación los hace nuestro equipo, y cada estudio pasa por dos controles antes de llegar a ti.</p>
+        <ul class="lista-check">
+          <li><div><b>Controles automáticos</b><span>Que cada cita esté textual en la transcripción, que la muestra calce con la propuesta y que no queden datos personales.</span></div></li>
+          <li><div><b>Revisión de una investigadora</b><span>Lee el análisis, ajusta la interpretación y firma la entrega.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque suave" id="como-cotizamos">
+    <div class="riel research-precio">
+      <div>
+        <h2 style="font-size:clamp(26px,3vw,36px)">Cómo cotizamos</h2>
+        <p class="bajada" style="margin-top:14px">No hay dos estudios iguales. El precio depende de cinco grandes ítems. La automatización reduce el trabajo operativo y eso se ve reflejado en los costos.</p>
+      </div>
+      <div class="tarjeta-cotiza" style="background:#fff">
+        <span class="grande">Cotización en 24 horas</span>
+        <p class="texto-gris">Cuéntanos tu problema por correo o WhatsApp y te enviamos una cotización. Sin costo y sin compromiso.</p>
+        <div class="botones"><a class="btn btn-p" href="/cotizar">Hablar con Valtito por WhatsApp</a>
+        <a class="btn btn-borde" href="mailto:vpina@valtia.cl?subject=Cotizaci%C3%B3n%20de%20estudio">Escribir por correo</a></div>
+      </div>
+      <ul class="factores-vis">
+        <li><span class="icono"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6a1 1 0 0 1 1 1v1h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2V3a1 1 0 0 1 1-1zm1 2v2h4V4zM7.6 10.4 6.5 11.5 8.5 13.5 12 10l-1.1-1.1-2.4 2.4zm5.4.1v1.5h4v-1.5zm-5.4 4.9-1.1 1.1 2 2 3.5-3.5-1.1-1.1-2.4 2.4zm5.4.1V17h4v-1.5z"/></svg></span><h3>Técnica</h3><p>Entrevistas, focus groups, encuesta o una mezcla.</p></li>
+        <li><span class="icono"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0h-1a4.6 4.6 0 0 1 2 3.5V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></svg></span><h3>Tamaño</h3><p>Número de entrevistas o grupos, o casos de la encuesta.</p></li>
+        <li><span class="icono"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 10c1.2 0 2.4.2 3.4.5A6 6 0 0 0 13 21H2v-2c0-2.7 5.3-5 8-5zm8 0a3 3 0 0 1 2.6 4.5l1.9 1.9-1.4 1.4-1.9-1.9A3 3 0 1 1 18 14zm0 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg></span><h3>Perfil a reclutar</h3><p>Mientras más específico, más difícil de encontrar.</p></li>
+        <li><span class="icono"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm1 5h-2v6l5 3 1-1.7-4-2.3z"/></svg></span><h3>Plazo</h3><p>Los estudios urgentes requieren más equipo en paralelo.</p></li>
+        <li><span class="icono"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm-1 7V3.5L18.5 9zM8 13h8v2H8zm0 4h8v2H8z"/></svg></span><h3>Entregables</h3><p>Informe, presentación, taller de bajada o formato de tu empresa.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cierre">
+    <div class="riel">
+      <div class="caja">
+        <div><h2>¿Tienes una decisión que tomar?</h2><p>Cuéntanos tu pregunta y te enviamos una propuesta con plazos y presupuesto.</p></div>
+        <a class="btn btn-blanco" href="/cotizar">Cotizar un estudio</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="franja-app">
+    <div class="riel">
+      <p><b>¿Eres una empresa de investigación de mercados?</b> El software que usamos en nuestros estudios también está disponible para tu equipo.</p>
+      <a class="enlace" href="/valtiaapp">Conocer ValtiaApp</a>
+    </div>
+  </section>
+</div>
+</Layout>

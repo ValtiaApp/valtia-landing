@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = 'Noticias | Valtia';
+const description = 'Lo que aprendemos haciendo estudios, guías para encargar uno y novedades de Valtia.';
+---
+<Layout title={title} description={description}>
+<div data-ruta="noticias">
+  <section class="noticias-cabeza">
+    <div class="riel">
+      <h1>Noticias</h1>
+      <p class="bajada" style="margin-top:12px">Lo que aprendemos haciendo estudios, guías para encargar uno y novedades de Valtia.</p>
+      <div class="buscador"><label for="buscar-nota" style="position:absolute;left:-9999px">Buscar</label><input type="text" id="buscar-nota" placeholder="Busca por tema"></div>
+      <div class="categorias" id="categorias">
+        <button type="button" aria-pressed="true" data-cat="">Todas</button>
+        <button type="button" aria-pressed="false" data-cat="Columnas">Columnas</button>
+        <button type="button" aria-pressed="false" data-cat="Guías">Guías</button>
+        <button type="button" aria-pressed="false" data-cat="Valtia">Valtia</button>
+      </div>
+    </div>
+  </section>
+  <section style="padding-bottom:96px">
+    <div class="riel">
+      <div class="grilla-notas" id="grilla-notas">
+        <a class="tarjeta-nota" href="/noticias/entrevistas-o-focus-groups" data-cat="Columnas" data-titulo="entrevistas o focus groups: cómo elegir según lo que necesitas decidir">
+          <div class="foto"><img src="/img/a06609575e.jpg" alt=""></div>
+          <span class="meta">Columnas · 4 min</span>
+          <h3>Entrevistas o focus groups: cómo elegir según lo que necesitas decidir</h3>
+          <p>Las dos técnicas sirven para entender a las personas, pero responden preguntas distintas. Una guía corta para no equivocarse al encargar un estudio.</p>
+        </a>
+        <a class="tarjeta-nota" href="/noticias/entrevistas-o-focus-groups" data-cat="Guías" data-titulo="cinco preguntas antes de encargar un estudio de mercado">
+          <div class="foto"><img src="/img/7d33bbc1dd.jpg" alt=""></div>
+          <span class="meta">Guías · 4 min</span>
+          <h3>Cinco preguntas antes de encargar un estudio de mercado</h3>
+          <p>Qué decisión vas a tomar, a quién necesitas escuchar y para cuándo. Lo que conviene tener claro antes de pedir una cotización.</p>
+        </a>
+        <a class="tarjeta-nota" href="/noticias/entrevistas-o-focus-groups" data-cat="Valtia" data-titulo="así revisamos cada cita antes de entregar un informe">
+          <div class="foto"><img src="/img/ec6c09df3b.jpg" alt=""></div>
+          <span class="meta">Valtia · 4 min</span>
+          <h3>Así revisamos cada cita antes de entregar un informe</h3>
+          <p>Por qué cada cita de un informe de Valtia se compara contra la transcripción original antes de llegar al cliente.</p>
+        </a>
+      </div>
+      <p class="sin-resultados" id="sin-notas" hidden>No hay notas sobre ese tema todavía.</p>
+    </div>
+  </section>
+</div>
+</Layout>

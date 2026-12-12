@@ -1,0 +1,37 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = 'Investigadores que construyen su propia tecnología | Valtia';
+const description =
+  'Ayudar a empresas e instituciones a decidir con evidencia. Y poner nuestra tecnología al servicio de ' +
+  'otras empresas de investigación, para que su equipo se…';
+---
+<Layout title={title} description={description}>
+<div data-ruta="nosotros">
+  <section class="nos-heroe">
+    <div class="riel">
+      <div>
+        <h1>Investigadores que construyen su propia tecnología</h1>
+      </div>
+      <div class="mosaico-equipo" aria-label="Equipo de Valtia">
+        <figure><button type="button" class="abre-bio" data-bio="bio-vp" aria-haspopup="dialog"><img src="/img/9e2e83b74a.jpg" alt="Valentina Piña"><figcaption><b>Valentina Piña</b>Cofundadora · Directora Ejecutiva</figcaption></button></figure>
+        <figure><button type="button" class="abre-bio" data-bio="bio-vr" aria-haspopup="dialog"><img src="/img/876235331f.jpg" alt="Valentina Rojas"><figcaption><b>Valentina Rojas</b>Cofundadora · Directora de Investigación</figcaption></button></figure>
+        <figure><button type="button" class="abre-bio" data-bio="bio-dp" aria-haspopup="dialog"><img src="/img/ab513b0afb.jpg" alt="Denis Piña"><figcaption><b>Denis Piña</b>Cofundador · Desarrollador</figcaption></button></figure>
+        <figure><button type="button" class="abre-bio" data-bio="bio-fg" aria-haspopup="dialog"><img src="/img/4c2f263f9d.jpg" alt="Francisca González"><figcaption><b>Francisca González</b>Cofundadora · Directora Comercial y de Finanzas</figcaption></button></figure>
+      </div>
+      
+      <template id="bio-vp"><img src="/img/9e2e83b74a.jpg" alt=""><div><h3>Valentina Piña</h3><p class="cargo">Cofundadora · Directora Ejecutiva</p><p>[Bio corta de Valentina, por escribir: trayectoria, en qué se especializa y qué hace en Valtia. Dos o tres frases.]</p></div></template>
+      <template id="bio-vr"><img src="/img/876235331f.jpg" alt=""><div><h3>Valentina Rojas</h3><p class="cargo">Cofundadora · Directora de Investigación</p><p>[Bio corta de Valentina, por escribir: trayectoria, en qué se especializa y qué hace en Valtia. Dos o tres frases.]</p></div></template>
+      <template id="bio-dp"><img src="/img/ab513b0afb.jpg" alt=""><div><h3>Denis Piña</h3><p class="cargo">Cofundador · Desarrollador</p><p>[Bio corta de Denis, por escribir: trayectoria, en qué se especializa y qué hace en Valtia. Dos o tres frases.]</p></div></template>
+      <template id="bio-fg"><img src="/img/4c2f263f9d.jpg" alt=""><div><h3>Francisca González</h3><p class="cargo">Cofundadora · Directora Comercial y de Finanzas</p><p>[Bio corta de Francisca, por escribir: trayectoria, en qué se especializa y qué hace en Valtia. Dos o tres frases.]</p></div></template>
+      <dialog id="bio" class="bio"><form method="dialog"><button class="cerrar" aria-label="Cerrar">×</button></form><div class="bio-cuerpo"></div></dialog>
+    </div>
+  </section>
+  <section class="bloque suave">
+    <div class="riel mision">
+      <div><h3>Misión</h3><p>Ayudar a empresas e instituciones a decidir con evidencia. Y poner nuestra tecnología al servicio de otras empresas de investigación, para que su equipo se dedique a interpretar, pensar y crear valor.</p></div>
+      <div><h3>Visión</h3><p>Ser referente en Latinoamérica en impulsar tecnología al servicio de la investigación.</p></div>
+    </div>
+  </section>
+</div>
+</Layout>

@@ -1,0 +1,91 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const SITE_URL = 'https://www.valtia.cl';
+const { title, description } = Astro.props;
+
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const canonical = SITE_URL + (path === '/' ? '/' : path);
+const enApp = ['/valtiaapp', '/precios', '/demo'].includes(path);
+const isActive = (href: string) => (path === href || path.startsWith(href + '/') ? 'page' : undefined);
+const cta = enApp
+  ? { label: 'Agendar demo', href: '/demo' }
+  : { label: 'Cotizar un estudio', href: '/cotizar' };
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Valtia" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    />
+  </head>
+  <body class:list={{ 'en-app': enApp }}>
+<header class="sitio">
+  <div class="riel">
+    <a class="logo" href="/" aria-label="Valtia, inicio"><img src="/img/f0f65d230f.png" alt="Valtia"></a>
+    <button class="hamb" type="button" id="hamb" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="/#estudios">Estudios</a>
+      <a href="/#como-trabajamos">Cómo trabajamos</a>
+      <a href="/noticias" aria-current={isActive('/noticias')}>Noticias</a>
+      <a href="/nosotros" aria-current={isActive('/nosotros')}>Nosotros</a>
+      <span class="sep" aria-hidden="true"></span>
+      <a class="discreto" href="/valtiaapp" aria-current={enApp ? 'page' : undefined}>Para empresas de investigación de mercados &rarr;</a>
+    </nav>
+    <a class="btn btn-p btn-chico" id="cta-head" href={cta.href}>{cta.label}</a>
+  </div>
+</header>
+
+<div class="subapp" aria-label="ValtiaApp">
+  <div class="riel">
+    <span class="nombre"><img src="/img/aa2b43c060.png" alt="">ValtiaApp <small>software para empresas de investigación de mercados</small></span>
+    <a href="/valtiaapp" class:list={{ on: path === '/valtiaapp' }}>El software</a>
+    <a href="/precios" class:list={{ on: path === '/precios' }}>Planes y precios</a>
+    <a href="/demo" class:list={{ on: path === '/demo' }}>Agendar demo</a>
+    <a class="der" href="https://app.valtia.cl" target="_blank" rel="noopener">Ingresar</a>
+  </div>
+</div>
+
+<main>
+  <slot />
+</main>
+
+<footer>
+  <div class="riel">
+    <div class="pie">
+      <div style="align-content:start"><img class="logo-pie" src="/img/9816a47ae5.png" alt="Valtia" style="height:56px;width:auto"></div>
+      <div><h4>Estudios</h4><ul><li><a href="/#estudios">Qué hacemos</a></li><li><a href="/#como-trabajamos">Cómo trabajamos</a></li><li><a href="/#como-cotizamos">Cómo cotizamos</a></li><li><a href="/cotizar">Cotizar un estudio</a></li><li><a href="/noticias">Noticias</a></li></ul></div>
+      <div><h4>Para empresas de investigación</h4><ul><li><a href="/valtiaapp">ValtiaApp</a></li><li><a href="/precios">Planes y precios</a></li><li><a href="/demo">Agendar demo</a></li><li><a href="https://app.valtia.cl" target="_blank" rel="noopener">Ingresar</a></li></ul></div>
+      <div><h4>Contacto</h4><ul><li>vpina@valtia.cl</li><li>+56 9 8596 0349</li><li>Chile</li><li><a href="/nosotros">Nosotros</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Valtia</span><span><a href="/terminos">Términos de uso</a> · <a href="/privacidad">Política de privacidad</a></span></div>
+  </div>
+</footer>
+
+    <script>
+      import '../scripts/site.js';
+    </script>
+  </body>
+</html>
